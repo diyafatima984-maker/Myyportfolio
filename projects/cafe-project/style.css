@@ -1,0 +1,242 @@
+
+.container1{
+    width: 100%;
+    background-color: rgb(56, 23, 6);
+    height: 600px;
+    border: 2px solid black;
+   
+    
+}
+.container{
+    width: 100%;
+    height: auto;
+    border: 2px solid gray;
+    margin: 0;
+    position: relative;
+    overflow: hidden;
+    padding: 10px;
+    box-sizing: border-box;
+   
+}
+.box1{
+     background-color: rgb(139, 74, 10);
+      border-radius: 800px;
+     position: absolute;
+    width: 270px;
+    height: 270px;
+    left: auto;
+    top: 3px;
+    right: 60px;
+}
+.box2{
+    background-color: rgb(249, 249, 127);
+    height: 170px;
+    width: 170px;
+    border-radius: 800px;
+    position: absolute;
+    left: auto;
+    top:55px;
+    right: 110px;
+ 
+  
+}
+.line{
+    width: 85px;
+    height: 30px;
+    margin-top: 70px;
+    margin-left: 40px;
+    border-radius: 50%;
+    border-bottom: 4px solid brown;
+     border-top: 4px solid brown;
+      border-left: 4px solid brown;
+     
+}
+h5{
+    color: beige;
+    margin-left: 1775px;
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+h3{
+    color: yellow;
+    font-size: 30px;
+      margin-left: 30px;
+      margin-top: 2px;
+}
+h1{
+    color: whitesmoke;
+    font-size: 60px;
+      margin-left: 30px;
+}
+p{
+    color: beige;
+    font-size: 25px;
+      margin-left: 30px;
+}
+button{
+    background-color: rgb(231, 141, 32);
+    color: aliceblue;
+    border-radius: 30px;
+    margin-left: 30px;
+    border:1px solid  rgb(231, 141, 32);
+}
+h4{
+    color: rgb(18, 18, 153);
+    font-size: 30px;
+    margin-top: 50px;
+    margin-left: 30px;
+
+}
+.card{
+    height: 70px;
+    width: 100%;
+    display: flex;
+   color: black;
+   gap: 300px;
+   margin-left: 0px;
+  text-align: center;
+  box-sizing: border-box;
+  justify-content: space-between;
+  padding: 10px;
+ 
+  
+}
+.card1{
+    height: 50px;
+    width: 250px;
+     background-color: bisque;
+    border: 1px solid grey;
+     text-align: center;
+     align-content: center;
+     flex: 1;
+}
+.card2{
+    height: 50px;
+    width: 250px;
+     background-color: bisque;
+    border: 1px solid grey;
+     align-content: center;
+    align-items: center;
+      flex: 1;
+}
+.card3{
+    height: 50px;
+    width: 250px;
+    background-color: bisque;
+    border: 1px solid grey;
+    align-content: center;
+    align-items: center;
+      flex: 1;
+}
+.mob-view{
+    display: none;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+@media(max-width:600px) {
+    .container{
+        display: none;
+    }
+    .mob-view{
+        display: block;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        max-width: none;
+        box-sizing: border-box;
+    }
+    body{
+   margin: 0;
+    padding: 0;
+   
+    }
+  
+}
+.mob-container1{
+    width: 100%;
+    background-color: rgb(56, 23, 6);
+    height: auto;
+    border: 2px solid black;
+   margin: 0;
+   padding:20px;
+   box-sizing: border-box;
+  
+    
+}
+
+h3{
+    color: yellow;
+    font-size: 30px;
+      margin-left: 30px;
+      margin-top: 0;
+}
+h1{
+    color: whitesmoke;
+    font-size: 60px;
+      margin-left: 30px;
+}
+p{
+    color: beige;
+    font-size: 25px;
+      margin-left: 30px;
+}
+button{
+    background-color: rgb(231, 141, 32);
+    color: aliceblue;
+    border-radius: 30px;
+    margin-left: 30px;
+    border:1px solid  rgb(231, 141, 32);
+}
+h4{
+    color: rgb(18, 18, 153);
+    font-size: 30px;
+    margin-top: 30px;
+    margin-left: 20px;
+
+}
+.mob-card{
+   flex-direction: column;
+    width: 100%;
+    display: flex;
+   color: black;
+   gap: 10px;
+   margin-left: 0;
+  text-align: center;
+  box-sizing: border-box;
+}
+.mob-card1{
+   
+    width: 200px;
+    height: 40px;
+     background-color: bisque;
+    border: 1px solid grey;
+     text-align: center;
+     align-content: center;
+     margin-left: 10px;
+}
+.mob-card2{
+ 
+    width: 200px;
+    height: 40px;
+     background-color: bisque;
+    border: 1px solid grey;
+     align-content: center;
+    align-items: center;
+     margin-left: 10px;
+}
+.mob-card3{
+   
+    width: 200px;
+    height: 40px;
+    background-color: bisque;
+    border: 1px solid grey;
+    align-content: center;
+    align-items: center;
+     margin-left: 10px;
+}
+
+
+
+

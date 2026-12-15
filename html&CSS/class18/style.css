@@ -1,0 +1,51 @@
+.container{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+   align-items: center;
+   justify-content: center;
+
+   background-color: antiquewhite;
+}
+
+.box1{
+   
+    background-color: rgb(33, 133, 26);
+    border-top: 10px solid rgb(13, 11, 11);
+    border-bottom:10px solid rgb(22, 9, 103) ;
+    border-left: 10px solid maroon;
+    border-right: 10px solid green;
+    border-radius: 700px;
+    box-shadow: 10px 10px 10px gray;
+    width: 250px;
+    height: 250px;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.5s ease, transform 2s ease;
+    animation: boxspin 1s infinite;
+  }
+.box2{
+    border-left: 2px solid black;
+    border-right: 2px solid black;
+    width: 150px;
+    height: 150px;
+    border-radius: 700px;
+    margin-top: 50px;
+    margin-left: 50px;
+}
+.box1:hover{
+    background-color: blueviolet;
+    cursor: pointer;
+   
+}
+@keyframes boxspin {
+     from {
+    background-color: rgb(166, 237, 193);
+    transform: rotate(0deg);
+    
+  }
+    to {
+     background-color: rgb(234, 219, 134);
+    transform: rotate(720deg);
+  }
+}

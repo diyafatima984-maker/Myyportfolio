@@ -1,0 +1,89 @@
+.container{
+    width: 100%;
+
+}
+.header{
+    width: 100%;
+    height: 200px;
+    background-color: rgb(233, 193, 206);
+    border: 10px solid rgb(58, 5, 5);
+}
+.row-container{
+    width: 100%;
+    border: 5px solid black;
+    display: flex;
+    align-items: stretch;
+}
+.row-left{
+    width: 76%;
+    border: 5px solid rgb(178, 32, 90);
+}
+.row-right{
+    background-color: black;
+    width: 24%;
+    
+    
+}
+.center{
+    display: flex;
+   align-items: center;
+   justify-content: center;
+}
+.row-1{
+    display: flex;
+}
+.row-1 .item{
+    height: 230px;
+    width: 50%;
+    border: 2px solid black;
+}
+
+.row-2{
+    display: flex;
+}
+.row-2 .item{
+    height: 230px;
+    width: 50%;
+    border: 2px solid black;
+}
+
+.row-right{
+    background-image: url('../assests/img/png5.avif');
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+
+}
+.row-1 .item1{
+        background-image: url('../assests/img/png1.webp');
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: center;
+}
+.row-1 .item2{
+      background-image: url('../assests/img/png6.jpg');
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: center;
+
+
+}
+.row-2 .item3{
+    background-image: url('../assests/img/png3.webp');
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: center;
+
+}
+.row-2 .item4{
+    background-image: url('../assests/img/png4.jpg');
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: center;
+
+}
+
+
+
+
+
+

@@ -1,0 +1,153 @@
+.container{
+    background-image: url('../orange.png');
+    height: 100vh;
+    width: 100%;
+
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    margin: 0;
+
+}
+body{
+    margin: 0;
+    padding: 0;
+}
+.container1{
+  background-image: url('../skin.png');
+    width: 900px;
+    height: 450px;
+     border: 2px solid black;
+     border-radius: 20px;
+}
+.box1{
+    height: 250px;
+    width: 250px;
+    position: absolute;
+    border-radius: 600px;
+    border:  2px solid rgb(242, 119, 47);
+    margin-left: 500px;
+    top: 150px;                                                                             
+}
+.dot{
+    width: 12px;
+    height: 12px;
+    background-color: rgb(236, 86, 31);
+    border-radius: 50%;
+    position: absolute;
+    }
+.dot1{
+    top: -6px;
+    left: 120px;
+}
+.dot2{
+    top:120px;
+    right: -7px;
+}
+.dot3{
+     top:120px;
+    left: -7px;
+}
+.dot4{
+    top:245px;
+    left: 120px;
+}
+.box2{
+    background-image:url('../food.png');
+   background-size: cover;
+   background-position: center;
+  
+    height: 200px;
+    width: 200px;
+    position: absolute;
+    border-radius: 600px;
+    
+    margin-left: 525px;
+    top: 175px;
+}
+.start{
+    margin-left: 300px;
+    display: flex;
+    margin-top: 20px;
+    gap: 20px;
+}
+
+h2{
+    margin-left: 20px;
+    font-size: 50px;
+}
+p{
+    margin-left: 20px;
+    margin-top: 30px;
+    font-size: 15px;
+}
+.two{
+    width: 130px;
+    height: 40px;
+    border-radius: 10px;
+    background-color: orangered;
+    color: bisque;
+    border: 1px solid orangered;
+    margin-left: 20px;
+}
+.one{
+     width: 130px;
+    height: 40px;
+    border-radius: 10px;
+    color: orangered;
+    border: 1px solid orangered;
+    background-color: rgb(254, 246, 236);
+}
+.button1{
+    position: absolute;
+    top: 200px;
+    right: 200px;
+    width: 90px;
+    height: 40px;
+    border-radius: 20px;
+     background-color: antiquewhite;
+    color: orangered;
+    border: 1px solid rgb(243, 100, 17);
+    
+   
+    
+    
+}
+.button2{
+    position: absolute;
+    top: 250px;
+    right: 200px;
+    width: 90px;
+    height: 40px;
+    border-radius: 20px;
+    background-color: antiquewhite;
+    color: orangered;
+   border: 1px solid rgb(243, 100, 17);
+    
+    
+}
+.button3{
+    position: absolute;
+    top: 300px;
+    right: 200px;
+    width: 90px;
+    height: 40px;
+    border-radius: 20px;
+    background-color: antiquewhite;
+    color: orangered;
+   border: 1px solid rgb(243, 100, 17);
+    
+    
+}
+.button4{
+    position: absolute;
+    top: 350px;
+    right: 200px;
+    width: 90px;
+    height: 40px;
+    border-radius: 20px;
+    background-color: antiquewhite;
+    color: orangered;
+   border: 1px solid rgb(243, 100, 17);
+    
+}
